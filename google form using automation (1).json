@@ -1,0 +1,308 @@
+{
+  "name": "google form using automation",
+  "nodes": [
+    {
+      "parameters": {
+        "formTitle": "Meghthiran Student Registration Form",
+        "formDescription": "Welcome to Meghthiran! Please fill in your details to complete your registration.",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Student Name"
+            },
+            {
+              "fieldLabel": "Email Address",
+              "fieldType": "email"
+            },
+            {
+              "fieldLabel": "College Name"
+            },
+            {
+              "fieldLabel": "Department"
+            },
+            {
+              "fieldLabel": "Year of Study",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "First Year"
+                  },
+                  {
+                    "option": "Second Year"
+                  },
+                  {
+                    "option": "Third Year"
+                  },
+                  {
+                    "option": "Fourth Year"
+                  }
+                ]
+              }
+            },
+            {
+              "fieldLabel": "Preferred Internship Domain",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "AI & Machine Learning"
+                  },
+                  {
+                    "option": "Web Development"
+                  },
+                  {
+                    "option": "Data Analytics"
+                  },
+                  {
+                    "option": "Cloud Computing"
+                  },
+                  {
+                    "option": "Cybersecurity"
+                  },
+                  {
+                    "option": "Other"
+                  }
+                ]
+              }
+            },
+            {
+              "fieldLabel": "Technical Skills",
+              "fieldType": "textarea"
+            },
+            {
+              "fieldLabel": "Why are you interested in this internship?",
+              "fieldType": "textarea"
+            },
+            {
+              "fieldLabel": "Resume Link",
+              "placeholder": "paste your resume link here"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.8,
+      "position": [
+        0,
+        0
+      ],
+      "id": "f1c3a956-a827-4652-89aa-8ae03c99422e",
+      "name": "On form submission",
+      "webhookId": "c3d161c5-8976-42ab-b27e-461176db8c65"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "12fBOCsqC2vZmEd8Fqcw7PSKUgw-nkpM3aUlZBVX5W64",
+          "mode": "list",
+          "cachedResultName": "Meghthiran_Registration_Database",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/12fBOCsqC2vZmEd8Fqcw7PSKUgw-nkpM3aUlZBVX5W64/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 37959926,
+          "mode": "list",
+          "cachedResultName": "Form Responses 1",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/12fBOCsqC2vZmEd8Fqcw7PSKUgw-nkpM3aUlZBVX5W64/edit#gid=37959926"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Full Name": "visruthi",
+            "Email Address": "visruthipichandi@gmail.com",
+            "College Name": "lkzdjgi",
+            "Department": "aeltjw4i",
+            "Year of Study": "aelitjw4",
+            "Preferred Internship Domain": "pejotgr",
+            "Technical Skills": "drilyjh",
+            "Why are you interested in this internship?": "lith",
+            "Resume Link": "sp49yu"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Timestamp",
+              "displayName": "Timestamp",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Full Name",
+              "displayName": "Full Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Email Address",
+              "displayName": "Email Address",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "College Name",
+              "displayName": "College Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Department",
+              "displayName": "Department",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Year of Study",
+              "displayName": "Year of Study",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Preferred Internship Domain",
+              "displayName": "Preferred Internship Domain",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Technical Skills",
+              "displayName": "Technical Skills",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Why are you interested in this internship?",
+              "displayName": "Why are you interested in this internship?",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Resume Link",
+              "displayName": "Resume Link",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        240,
+        0
+      ],
+      "id": "59bf096e-0869-4e20-9c34-01527facfb69",
+      "name": "Append row in sheet",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "tN1TIvDSPmwxQU6Z",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "sendTo": "visruthipichandi@gmail.com",
+        "subject": "Meghthiran Registration Successful",
+        "emailType": "text",
+        "message": "Hello,  Thank you for registering with Meghthiran!  We have successfully received your internship registration details.  Our team will review your information and contact you with further updates.  Thank you for your interest!  Regards, Meghthiran Team",
+        "options": {
+          "replyToSenderOnly": true
+        }
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        464,
+        0
+      ],
+      "id": "f85141a5-b15c-4b51-8415-af148a263bff",
+      "name": "Send a message",
+      "webhookId": "021feec4-7ba3-4e26-a66d-e0f6cc4c8af6",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "4ikt96Pto7qVTV3t",
+          "name": "Gmail account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "On form submission": {
+      "main": [
+        [
+          {
+            "node": "Append row in sheet",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Append row in sheet": {
+      "main": [
+        [
+          {
+            "node": "Send a message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send a message": {
+      "main": [
+        []
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "22ecd56d-f21e-4ebc-a1d0-b3de77992188",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "9c606086d9658ecaeee44d1a8ca2ca26515919b5609f33080f77c0eae1ea2834"
+  },
+  "nodeGroups": [],
+  "id": "Eq0euP4ziJQNutBw",
+  "tags": []
+}
